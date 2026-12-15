@@ -1,12 +1,5 @@
 
 
-<div>
-    <a href="https://github.com/technologiespro">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=technologiespro&layout=compact&langs_count=7&theme=prussian"/>
-    </a>
-</div>
-
-
 
 ![snake animation](https://github.com/technologiespro/technologiespro/blob/output/github-snake-dark.svg?color_snake=orange&color_dots=#575757,#74cc8f,#44a662,#228240,#065e21)
 
@@ -64,6 +57,10 @@ No AI Coding Activity Tracked This Week
  Last Updated on 01/11/2026 00:46:41 UTC
 <!--END_SECTION:waka-->
 
+<div>
+        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=technologiespro&layout=compact&langs_count=7&theme=prussian"/>
+
+</div>
 
 ![115834477-dbab4500-a447-11eb-908a-139a6edaec5c](https://user-images.githubusercontent.com/9394904/178273008-8bc0cb36-da9e-4533-9a3a-edc2486d3ee4.gif)
 
