@@ -1,12 +1,11 @@
 
-<!--
+
 <div>
     <a href="https://github.com/technologiespro">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=technologiespro&show_icons=true&theme=prussian&include_all_commits=true&count_private=true"/>
         <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=technologiespro&layout=compact&langs_count=7&theme=prussian"/>
     </a>
 </div>
--->
+
 
 
 ![snake animation](https://github.com/technologiespro/technologiespro/blob/output/github-snake-dark.svg?color_snake=orange&color_dots=#575757,#74cc8f,#44a662,#228240,#065e21)
@@ -68,29 +67,14 @@ No AI Coding Activity Tracked This Week
 
 ![115834477-dbab4500-a447-11eb-908a-139a6edaec5c](https://user-images.githubusercontent.com/9394904/178273008-8bc0cb36-da9e-4533-9a3a-edc2486d3ee4.gif)
 
-<table style="border:none !important;;border:0;">
-<tr style="border:none !important;;border:0;">
-<td style="border:none !important;border:0;width:50%;vertical-align:top;">
 
-<a href="https://smartholdem.io">
-  <img style="border:solid 4px #32465e;" src="sth.jpg"
-  alt="SmartHoldem Network" title="SmartHoldem WEB 4.0 Network"/>
-<figcaption>Real WEB 4.0</figcaption></a>
-
-</td>
- <td style="border:none;border:0;width:50%;vertical-align:top;">
-<a href="https://xbts.io">
-  <img style="border:solid 4px #32465e !important;" src="xbts.jpg"
-  alt="XBTS DEX" title="XBTS Cross-Chain DEX"/>
-<figcaption>XBTS DEX Exchange</figcaption>
+<figure>
+<figcaption>Real WEB 4.0</figcaption>
+<a href="https://github.com/Netfory">
+<img style="border:solid 4px #32465e;" src="sth.jpg"
+  alt="Netfory Network" title="WEB 4.0 Network"/>
 </a>
-
-</td>
-</tr>
-</table>
-
-
-
+</figure>
 
 
 ![115834477-dbab4500-a447-11eb-908a-139a6edaec5c](https://user-images.githubusercontent.com/9394904/178273008-8bc0cb36-da9e-4533-9a3a-edc2486d3ee4.gif)
